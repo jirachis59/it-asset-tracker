@@ -1,0 +1,260 @@
+
+/* =========================================
+   APPLICATION LAYOUT
+========================================= */
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-layout {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+}
+
+/* =========================================
+   PROFESSIONAL SIDEBAR
+========================================= */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 270px;
+  min-width: 270px;
+  min-height: 100vh;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  color: #ffffff;
+  background: #111c32;
+}
+
+.sidebar-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  padding: 4px 8px 25px;
+  border-bottom: 1px solid #2b3850;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 11px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.sidebar-brand-text h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.sidebar-brand-text p {
+  margin: 5px 0 0;
+  color: #91a1b8;
+  font-size: 11px;
+}
+
+/* =========================================
+   SIDEBAR NAVIGATION
+========================================= */
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sidebar-label {
+  margin: 0 0 12px;
+  padding: 0 12px;
+  color: #8494ad;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 46px;
+  gap: 12px;
+  padding: 0 13px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #b8c4d6;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background: #1e2d46;
+  color: #ffffff;
+}
+
+.sidebar-link.active {
+  background: #243654;
+  color: #ffffff;
+}
+
+.sidebar-icon {
+  width: 21px;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 19px;
+}
+
+.sidebar-menu-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sidebar-menu-title {
+  flex: 1;
+}
+
+.sidebar-arrow {
+  margin-left: auto;
+  color: #91a1b8;
+  font-size: 19px;
+}
+
+/* =========================================
+   STAFF MANAGEMENT SUBMENU
+========================================= */
+
+.sidebar-submenu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 2px 0 9px 16px;
+  padding: 7px 0 7px 13px;
+  border-left: 1px solid #40516d;
+}
+
+.sidebar-sublink {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #aebbd0;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-sublink:hover {
+  background: #1e2d46;
+  color: #ffffff;
+}
+
+.sidebar-sublink.active {
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* =========================================
+   SIDEBAR FOOTER
+========================================= */
+
+.sidebar-bottom {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: auto;
+  padding: 18px 9px 4px;
+  border-top: 1px solid #2b3850;
+}
+
+.sidebar-bottom-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #1e3a5f;
+  color: #60a5fa;
+}
+
+.sidebar-bottom p {
+  margin: 0;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sidebar-bottom small {
+  display: block;
+  margin-top: 4px;
+  color: #91a1b8;
+  font-size: 10px;
+}
+
+/* =========================================
+   RESPONSIVE SIDEBAR
+========================================= */
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 230px;
+    min-width: 230px;
+  }
+}
+
+@media (max-width: 650px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 14px;
+  }
+
+  .sidebar-heading {
+    margin-bottom: 15px;
+  }
+
+  .sidebar-nav {
+    gap: 5px;
+  }
+
+  .sidebar-bottom {
+    margin-top: 20px;
+  }
+}

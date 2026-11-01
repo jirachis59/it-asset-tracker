@@ -1,0 +1,171 @@
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+:root {
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #172033;
+  background: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Form elements */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px 12px;
+  color: #172033;
+  background: #fff;
+  border: 1px solid #d8deea;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #3867d6;
+  box-shadow: 0 0 0 3px rgb(56 103 214 / 12%);
+}
+
+textarea {
+  resize: vertical;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #354158;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: #172033;
+}
+
+h2 {
+  margin-bottom: 8px;
+  font-size: 1.8rem;
+}
+
+h3 {
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+}
+
+.muted {
+  color: #718096;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Common button styles */
+.primary-button,
+.secondary-button,
+.small-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.primary-button {
+  min-height: 42px;
+  padding: 11px 16px;
+  color: #fff;
+  background: #2859c5;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: #2049a5;
+}
+
+.secondary-button {
+  min-height: 38px;
+  padding: 9px 13px;
+  color: #34425b;
+  background: #fff;
+  border-color: #d8deea;
+}
+
+.secondary-button:hover:not(:disabled) {
+  background: #f1f5fb;
+  border-color: #b9c5d9;
+}
+
+.small-button {
+  padding: 7px 10px;
+  color: #34425b;
+  background: #fff;
+  border-color: #d8deea;
+  font-size: 0.8rem;
+}
+
+.small-button:hover:not(:disabled) {
+  background: #f1f5fb;
+}
+
+.return-button {
+  color: #166534;
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.delete-button {
+  color: #b42318;
+  background: #fff5f5;
+  border-color: #fecaca;
+}
+
+.delete-button:hover:not(:disabled) {
+  background: #fee2e2;
+}

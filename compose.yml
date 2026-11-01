@@ -22,7 +22,7 @@ services:
 
   app:
     build:
-      context: .
+      context: ./backend
       dockerfile: Dockerfile
     container_name: it-asset-tracker-test-app
     environment:
@@ -32,7 +32,6 @@ services:
       JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in your environment}
       APP_BOOTSTRAP_ADMIN_USERNAME: ${APP_BOOTSTRAP_ADMIN_USERNAME:?Set APP_BOOTSTRAP_ADMIN_USERNAME in your environment}
       APP_BOOTSTRAP_ADMIN_PASSWORD: ${APP_BOOTSTRAP_ADMIN_PASSWORD:?Set APP_BOOTSTRAP_ADMIN_PASSWORD in your environment}
-     
     ports:
       - "8083:8081"
     depends_on:
@@ -44,6 +43,7 @@ services:
 
 volumes:
   asset_tracker_test_data:
+    name: it-asset-tracker-main_asset_tracker_test_data
 
 networks:
   asset-tracker-network:

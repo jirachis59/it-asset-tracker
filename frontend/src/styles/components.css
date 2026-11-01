@@ -1,0 +1,254 @@
+
+/* =================================
+   LOGIN PAGE
+================================= */
+
+.login-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top left, rgb(66 115 230 / 12%), transparent 36%),
+    #f4f7fb;
+}
+
+.login-card {
+  width: min(100%, 420px);
+  padding: 34px;
+  background: #fff;
+  border: 1px solid #e3e8f1;
+  border-radius: 18px;
+  box-shadow: 0 18px 55px rgb(27 45 82 / 9%);
+}
+
+.login-card h1 {
+  margin: 18px 0 8px;
+  font-size: 1.65rem;
+}
+
+.login-card > .muted {
+  margin-bottom: 25px;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-stack label:not(:first-child) {
+  margin-top: 5px;
+}
+
+.form-stack .primary-button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* =================================
+   BRAND LOGO
+================================= */
+
+.brand-mark {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  color: #fff;
+  background: #2859c5;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.brand-mark.small {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  font-size: 0.95rem;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px max(24px, calc((100vw - 1440px) / 2));
+  background: #fff;
+  border-bottom: 1px solid #e5eaf2;
+}
+
+.topbar-brand,
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.topbar-brand h1 {
+  margin: 0 0 3px;
+  font-size: 1.05rem;
+}
+
+.topbar-brand p {
+  margin: 0;
+  color: #718096;
+  font-size: 0.8rem;
+}
+
+.user-area {
+  gap: 18px;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.user-info strong {
+  font-size: 0.9rem;
+}
+
+.user-info span {
+  color: #718096;
+  font-size: 0.78rem;
+}
+
+/* =================================
+   ALERT MESSAGES
+================================= */
+
+.alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 12px 15px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.alert button {
+  flex-shrink: 0;
+  padding: 0 4px;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  font-size: 1.3rem;
+}
+
+.alert-error {
+  color: #9b1c1c;
+  background: #fff1f1;
+  border-color: #fecaca;
+}
+
+.alert-success {
+  color: #166534;
+  background: #effcf3;
+  border-color: #bbf7d0;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.app-footer {
+  padding: 12px 0 4px;
+  color: #8792a5;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+/* =================================
+   RESPONSIVE COMPONENTS
+================================= */
+
+@media (max-width: 650px) {
+  .topbar {
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .topbar-brand {
+    gap: 9px;
+  }
+
+  .topbar-brand h1 {
+    font-size: 0.95rem;
+  }
+
+  .user-area {
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .user-info {
+    align-items: flex-end;
+  }
+
+  .login-card {
+    padding: 25px;
+  }
+
+/* Staff Management */
+
+/* Staff Account Details Table */
+
+.staff-details-table {
+  margin: 24px 0;
+}
+
+.staff-details-table th {
+  width: 30%;
+  text-align: left;
+  background: #f8fafc;
+}
+
+.staff-details-table td {
+  text-align: left;
+}
+
+.staff-name-link:hover {
+  text-decoration: underline;
+}
+
+.staff-name-link:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+
+.staff-details-grid .form-group {
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.staff-details-grid .form-group p {
+  margin: 8px 0 0;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .staff-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+}
